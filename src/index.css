@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ---------------------------
+   Professional gradient base
+----------------------------*/
+.bg-main-gradient {
+  background: radial-gradient(circle at 20% 20%, #0e1114, #07080a 60%),
+              radial-gradient(circle at 80% 80%, #0c0f14, #07080a 60%);
+}
+
+/* ---------------------------
+   Smooth ambient gradient animation
+----------------------------*/
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 0%, 100% 100%;
+  }
+  50% {
+    background-position: 100% 0%, 0% 100%;
+  }
+  100% {
+    background-position: 0% 0%, 100% 100%;
+  }
+}
+
+.animate-gradientShift {
+  animation: gradientShift 12s ease-in-out infinite alternate;
+}
+
+/* ---------------------------
+   Glow blobs (muted & professional)
+----------------------------*/
+.bg-blob-1 {
+  background: rgba(30, 180, 150, 0.4);
+}
+
+.bg-blob-2 {
+  background: rgba(0, 140, 255, 0.35);
+}
+
+.bg-blob-3 {
+  background: rgba(255, 255, 255, 0.06);
+}
+
+/* Blob movement - very slow & calm */
+@keyframes blobMove1 {
+  0%, 100% { transform: translate(0px, 0px) scale(1); }
+  50% { transform: translate(40px, -30px) scale(1.05); }
+}
+.animate-blobMove1 {
+  animation: blobMove1 18s ease-in-out infinite;
+}
+
+@keyframes blobMove2 {
+  0%, 100% { transform: translate(0px, 0px) scale(1); }
+  50% { transform: translate(-50px, 20px) scale(1.08); }
+}
+.animate-blobMove2 {
+  animation: blobMove2 20s ease-in-out infinite;
+}
+
+/* Soft floating highlight */
+@keyframes blobFloat {
+  0%, 100% { transform: translate(-50%, 0px); }
+  50% { transform: translate(-50%, -20px); }
+}
+.animate-blobFloat {
+  animation: blobFloat 16s ease-in-out infinite;
+}
